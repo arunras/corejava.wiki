@@ -22,3 +22,6 @@
 * assertNull(value)
 * assertNotNull(value)
 * assertThat(actual, matcher)
+
+# Stubs
+Stub is a piece of code used to stand in for some other programming functionality. A stub may simulate the behavior of existing code (such as a procedure on a remote machine) or be a temporary for a substitute yet-to-be-developed code. 
