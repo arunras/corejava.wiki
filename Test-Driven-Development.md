@@ -16,9 +16,9 @@
 * Are there any error conditions?
 
 ## JUnit Asserts
-assertTrue(boolean condition)
-assertFalse(boolean condition)
-assertEquals(expected, actual)
-assertNull(value)
-assertNotNull(value)
-assertThat(actual, matcher)
+* assertTrue(boolean condition)
+* assertFalse(boolean condition)
+* assertEquals(expected, actual)
+* assertNull(value)
+* assertNotNull(value)
+* assertThat(actual, matcher)
