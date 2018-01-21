@@ -26,7 +26,7 @@
 # Stubs
 Stub is a piece of code used to stand in for some other programming functionality. A stub may simulate the behavior of existing code (such as a procedure on a remote machine) or be a temporary for a substitute yet-to-be-developed code. 
 ## Stubs vs Mocks
-* [STUBS] is Used to test data
-* [MOCKS] is Used to test behavior
-* [STUBS & MOCKS] are used to Override external dependencies
+* [**STUBS**] is Used to test data
+* [**MOCKS**] is Used to test behavior
+* [**STUBS & MOCKS**] are used to Override external dependencies
  
