@@ -12,5 +12,8 @@ Question - When compare 2 objects, which one should come first?
 @Override
 public int compareTo(Object arg0) {
   // code goes here
+  // return 0 - the same value
+  // return <0 - current object comes first
+  // return >0 - arg0 comes first
 }
 ```
