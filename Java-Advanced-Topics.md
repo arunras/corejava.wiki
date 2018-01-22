@@ -62,3 +62,13 @@ Instantiate NestedStaticClass
 ```java
 Collections.sort(books, new Book.ReverseTitleComparator());
 ```
+> ## Anonymous Class
+**Anonymous** is a class which doesn't have **Name**
+```java
+Collections.sort(books, new Comparator<Book>() {
+  @Override
+  public int compare(Book o1, Book o2) {
+    return -(o1.getId() - o2.getId());
+  }
+});
+``` 
