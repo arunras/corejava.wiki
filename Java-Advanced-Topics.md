@@ -1,4 +1,5 @@
 # Collection
+![Collection Diagram](https://www.programcreek.com/wp-content/uploads/2009/02/java-collection-hierarchy.jpeg)
 > ## Sorting Data
 Question - When compare 2 objects, which one should come first?
 
@@ -36,3 +37,9 @@ public class MyComparator implements Comparator<Book> {
 ```java
 Collections.sort(myList, new MyComparator());
 ```
+> ## Types of List
+|          | ArrayList | LinkedList     |
+|----------|-----------|----------------|
+| get()    | O(1)      | O(n)           |
+| add()    | O(1)      | O(1) amortized |
+| remove() | O(n)      | O(n)           |
