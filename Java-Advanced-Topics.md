@@ -8,6 +8,10 @@ Question - When compare 2 objects, which one should come first?
 | **title**: The Lord of the Rings | **title**: Le Petit Prince   |
 | **author**: J. R. R. Tolkien     | **author**: Antoine De Saint |
 
+**Option 1**: implement Comparable
+
+**Option 2**: define a Comparator
+
 > ## Comparable Interface
 ```java
 @Override
