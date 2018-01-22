@@ -1,4 +1,4 @@
->### Sorting Data
+> ### Sorting Data
 Question - When compare 2 objects, which one should come first?
 
 | Book1                            | Book2                    |
@@ -7,7 +7,7 @@ Question - When compare 2 objects, which one should come first?
 | **title**: The Lord of the Rings | **title**: Le Petit Prince   |
 | **author**: J. R. R. Tolkien     | **author**: Antoine De Saint |
 
->### Comparable Interface
+> ### Comparable Interface
 ```java
 @Override
 public int compareTo(Object arg0) {
