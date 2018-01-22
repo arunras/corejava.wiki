@@ -22,3 +22,17 @@ public int compareTo(Object arg0) {
   // return >0 - arg0 comes first
 }
 ```
+
+> ## Comparator Interface
+```java
+public class MyComparator implements Comparator<Book> {
+  @Override
+  public int compare(Book arg0, Book arg1) {
+    //return 0, +1, -1
+  }
+}
+```
+**To use Collections.sort()**
+```java
+Collections.sort(myList, new MyComparator());
+```
