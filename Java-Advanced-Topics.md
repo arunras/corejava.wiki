@@ -44,3 +44,21 @@ Collections.sort(myList, new MyComparator());
 | add()    | O(1)      | O(1) amortized |
 | remove() | O(n)      | O(n)           |
 | sort()   | O(n)      | O(n)           |
+
+> ## Nested Static Class
+```java
+public class Book implements Comparable<Book>{
+  public static class ReverseTitleComparator implements Comparator<Book> {
+    @Override
+      public int compare(Book arg0, Book arg1) {
+	return -(arg0.getTitle().compareTo(arg1.getTitle()));
+      }
+  }
+  ...
+  ...
+}
+```
+Instantiate NestedStaticClass
+```java
+Collections.sort(books, new Book.ReverseTitleComparator());
+```
