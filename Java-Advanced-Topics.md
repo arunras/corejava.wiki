@@ -1,5 +1,6 @@
 ### Sorting Data
 Question - When compare 2 objects, which one should come first?
+
 | Book1                        | Book2                    |
 |------------------------------|--------------------------|
 | id: 1                        | id: 2                    |
