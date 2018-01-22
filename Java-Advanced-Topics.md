@@ -43,3 +43,4 @@ Collections.sort(myList, new MyComparator());
 | get()    | O(1)      | O(n)           |
 | add()    | O(1)      | O(1) amortized |
 | remove() | O(n)      | O(n)           |
+| sort()   | O(n)      | O(n)           |
