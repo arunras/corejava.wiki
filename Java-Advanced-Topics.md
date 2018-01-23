@@ -154,3 +154,27 @@ for (int i = 0; i < bookList.size(); i++) {
   System.out.println(bookList.get[i].getTittle());
 }
 ```
+> ## More Flexible Collection 
+1. Provide an Interface as a parameterized type
+2. Use sub classes
+3. Use Whildcards
+
+**Unbounded Wildcard** - works with any type of object
+```java
+List<?>
+```
+**Bounded Wildcard** - works with a defined set of objects
+```java
+List<? extends CustomerInterface>
+List<? extends Number>
+```
+
+**Bounded Wildcard - Alternative**
+```java
+List<? super Person>
+```
+> ## Method Signature
+```java
+public static <T> void sort(List<T> list, Comparator<? super T> c)
+``` 
+**Interpretation:** It's a public static method. a <T> in ankle brackets which is a generic method with identifier of **T**. The **void** keyword indicates the method doesn't return any value and it's call **sort**. The method takes 2 parameters. The first is called **list**, and it's a List of parameterized T, and the T matches the identifier started of the line so if we passed in a List of a strings then T will represent a string. If it's a list of customer, T will represent a customer. And the second parameter which is called **c** is a comparator object. The comparator is also a generic type which will work with either the type itself or any super type.
