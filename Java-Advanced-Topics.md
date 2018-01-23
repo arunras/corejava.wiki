@@ -99,6 +99,43 @@ public <E> void myMethod<E myValue>
 public <E> E myMethod<E myValue> 
 public <A> A myMethod<A myValue1, A myValue2> 
 ```
+> ## Raw and Parameterized Types
+**Paramenterized Type**
+```java
+List<String> list1 = new ArrayList<String>();
+List<Double> list2 = new ArrayList<Double>();
+```
+**Raw Type**
+```java
+List list3 = new ArrayList();
+```
+> ## Dealing with Warnings:
+1. Understand the warning
+2. Use a type-safe alternative
+3. Accept the warning message (use `@SuppressWarnings`)
+4. Test thoroughly!
+
+> ## Type Erasure
+**Type Erasure** is a compile-time process of replacing all parameterized types with casts.
+
+**Parameterized type**
+```java
+List<Integer> myList = new ArrayList<Integer>();
+myList.add(123);
+myList.add(456);
+
+Integer item1 = myList.get(0);
+Integer item2 = myList.get(1);
+```
+**Converted to Raw type and casts are inserted to convert the types**
+```java
+List myList = new ArrayList();
+myList.add(123);
+myList.add(456);
+
+Integer item1 = (Integer) myList.get(0);
+Integer item2 = (Integer) myList.get(1);
+```
 
 > ## For Each Syntax
 ```java
