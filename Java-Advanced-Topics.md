@@ -89,6 +89,16 @@ Collections.sort(books, new Comparator<Book>() {
 * Can either manipulate or contains other classes
 * We don't know at design time which classes will be used
 * Example: ArrayList<String>
+> ## Generic Class Definition
+```java
+public class MyClass<A,B,C,...>  
+```
+> ## Generic Method Definition
+```java
+public <E> void myMethod<E myValue>  
+public <E> E myMethod<E myValue> 
+public <A> A myMethod<A myValue1, A myValue2> 
+```
 
 > ## For Each Syntax
 ```java
