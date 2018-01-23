@@ -88,4 +88,4 @@ Collections.sort(books, new Comparator<Book>() {
 **A Generic Class**:
 * Can either manipulate or contains other classes
 * We don't know at design time which classes will be used
-Example: ArrayList<String>
+* Example: ArrayList<String>
