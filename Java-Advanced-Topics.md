@@ -93,6 +93,6 @@ Collections.sort(books, new Comparator<Book>() {
 > ## For Each Syntax
 ```java
 for (Object nextVariable: List) {
-  //System.out.println(Object.nextVariable);
+  System.out.println(Object.nextVariable);
 }
 ```
