@@ -83,3 +83,9 @@ Collections.sort(books, new Comparator<Book>() {
 * If two objects are decided to be equal to each other,  they must have the same hashCode. 
 * If two objects have the same hashCodes, it doesn't necessary mean that they're equal.
 * If two objects have different hashCodes, they must definitely be different objects. 
+
+# Generics
+**A Generic Class**:
+* Can either manipulate or contains other classes
+* We don't know at design time which classes will be used
+Example: ArrayList<String>
