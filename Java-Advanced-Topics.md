@@ -89,3 +89,10 @@ Collections.sort(books, new Comparator<Book>() {
 * Can either manipulate or contains other classes
 * We don't know at design time which classes will be used
 * Example: ArrayList<String>
+
+> ## For Each Syntax
+```java
+for (Object nextVariable: List) {
+  //System.out.println(Object.nextVariable);
+}
+```
