@@ -1,8 +1,10 @@
 > ## Thread
-**Thread:** is a single flow of code within an application.
+**A Thread:** is a single flow of code within an application.
 
-**Multi-Threading:** is more than one flow through the code running at the same time.
+**Multi-Threading:** is a many different flows through the code running at the same time.
 
-**Process:** is a running application.
+**Process:** is a running application. Each process could have many threads.
 
 ![Thread](https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/images/Chapter4/4_01_ThreadDiagram.jpg)
+
+Each **process** has it's own memory. **Threads** within the process share that memory.
