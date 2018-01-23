@@ -37,7 +37,7 @@ public class MyComparator implements Comparator<Book> {
 ```java
 Collections.sort(myList, new MyComparator());
 ```
-> ## Types of List
+> ## List: ArrayList & LinkedList
 |          | ArrayList | LinkedList     |
 |----------|-----------|----------------|
 | get()    | O(1)      | O(n)           |
@@ -72,3 +72,14 @@ Collections.sort(books, new Comparator<Book>() {
   }
 });
 ``` 
+> ## Map: HashMap & LinkedHasMap
+**Map**: is a **key** and **value**. Each key of **Map** points to value
+
+**1. HashMap:** items iterate in a "random" order. When we instantiate a new HashMap, it's created as an array with an initial capacity of 16 elements. Each bucket(element) of the array could contain many objects which is a LinkedList. It has a factor which has value of 0.75 (3 quarters). When 3 quarters of the buckets have one or more elements in them, then the HashMap is considered to be getting full, so it's resized. And in fact, it will double in size at this point. 
+
+**2. LinkedHashMap:** items iterate in a defined order.
+
+**HashCode:** each Object in Java has a HashCode. 
+* If two objects are decided to be equal to each other,  they must have the same hashCode. 
+* If two objects have the same hashCodes, it doesn't necessary mean that they're equal.
+* If two objects have different hashCodes, they must definitely be different objects. 
