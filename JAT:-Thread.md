@@ -1,2 +1,2 @@
 > ## Thread
-**Thread** is an independent path of execution through program code.
+**Thread** is a single flow of code within an application.
