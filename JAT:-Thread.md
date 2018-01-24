@@ -8,3 +8,17 @@
 ![Thread](https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/images/Chapter4/4_01_ThreadDiagram.jpg)
 
 Each **process** has it's own memory. **Threads** within the process share that memory.
+
+> ## Collections
+* Modern collections are NOT thread-safe
+* Create a Thread-Safe version with:
+
+```
+CopyOnWriteArrayList
+```
+```
+Collections.synchronizedList
+```
+```
+Collections.synchronizedMap
+```
