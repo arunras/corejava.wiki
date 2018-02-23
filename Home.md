@@ -1,3 +1,2 @@
-Welcome to the corejava wiki!
-
-[Java Advanced Topics](https://github.com/arunras/corejava/wiki/Java-Advanced-Topics)
+# Multi-tiered Web application environment
+![Muti tiers](https://www.ibm.com/developerworks/web/library/wa-aj-multitier/fig01.gif)
